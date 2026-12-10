@@ -17,7 +17,7 @@
   "author": "arrow2nd",
   "license": "MIT",
   "devDependencies": {
-    "rimraf": "^6.0.0"
+    "rimraf": "^6.1.4"
   }
 }
 
